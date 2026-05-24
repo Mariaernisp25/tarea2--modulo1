@@ -1,0 +1,5 @@
+Es importante porque la terminal permite al desarrollador moverse rápidamente entre carpetas y gestionar archivos sin depender de interfaces gráficas. Esto hace que el trabajo sea más eficiente y preciso.
+
+Además, facilita la organización de proyectos, ya que se pueden crear, mover o eliminar carpetas y archivos con comandos simples como mkdir, cd o rm. También es clave para trabajar con herramientas de desarrollo como Git y sistemas de control de versiones.
+
+El uso de la terminal ayuda a automatizar tareas, ahorrar tiempo y reducir errores en la gestión de archivos. Por eso, es una habilidad esencial en el desarrollo de software moderno.
